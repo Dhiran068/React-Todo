@@ -1,0 +1,44 @@
+.container{
+    margin-top: 80px;
+    background-color: #ffffff;
+    border: 1px solid #4f4f4f;
+    width: 700px;
+    flex: 1;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 1px 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.container h1{
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.todo{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+.todo input{
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.todo button{
+    padding: 10px 25px;
+    background-color: #003cff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.lists{
+    margin-top: 40px;
+    font-weight: 700;
+}

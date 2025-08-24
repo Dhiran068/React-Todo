@@ -8,6 +8,10 @@ In the project directory, you can run:
 
 ### `npm start`
 
+'<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>'
+
+'<i class='bx bx-trash delete'></i>'
+
 Runs the app in the development mode.\
 Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
